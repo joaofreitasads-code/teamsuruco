@@ -97,4 +97,3 @@ footer{text-align:center;padding:48px 6vw;border-top:1px solid var(--borda)}
 @keyframes correr{to{transform:translateX(-50%)}}
 @media(max-width:860px){.trilho{animation-duration:34s}}
 @media(prefers-reduced-motion:reduce){.trilho{animation:none}}
-.planos{grid-template-columns:minmax(0,420px);justify-content:center}

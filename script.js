@@ -23,7 +23,9 @@ document.getElementById('form').addEventListener('submit', async e => {
   aviso.append(a);
 });
 
-// O botão do plano leva ao formulário.
-const btn = document.querySelector('#planos article a.btn');
-btn.href = '#pre';
-btn.removeAttribute('target');
+// Cada botão leva ao formulário já com o plano escolhido.
+document.querySelectorAll('#planos article').forEach((card, i) => {
+  card.querySelector('a.btn').addEventListener('click', () => {
+    document.querySelector('[name=Plano]').selectedIndex = i;
+  });
+});
