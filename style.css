@@ -3,7 +3,7 @@
 html{scroll-behavior:smooth}
 body{background:var(--noite);color:#f2f4f1;font:400 16px/1.6 Inter,system-ui,sans-serif}
 a{color:inherit}
-h1,h2,h3,.marca,.num,.faixa,.preco strong{font-family:Unbounded,Impact,sans-serif;font-weight:800;text-transform:uppercase;line-height:1.1}
+h1,h2,h3,.marca,.num,.faixa{font-family:Unbounded,Impact,sans-serif;font-weight:800;text-transform:uppercase;line-height:1.1}
 section{scroll-margin-top:60px}
 .w{max-width:1100px;margin:0 auto;padding:80px 6vw}
 .estreito{max-width:760px}
@@ -53,16 +53,6 @@ h1{font-size:clamp(3rem,8vw,6rem);font-style:italic;margin:8px 0 18px;text-shado
 .bonus li{display:flex;gap:18px;padding:20px 0;border-top:1px solid var(--borda)}
 .bonus span{color:var(--verde)}
 .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-#planos .centro{margin-bottom:40px;color:#a3aca5}
-.planos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.planos article{position:relative;display:flex;flex-direction:column;gap:18px;padding:34px 26px;background:#141a16;border:1px solid var(--borda);border-radius:6px}
-.planos .destaque{border:2px solid var(--verde)}
-.etiqueta{position:absolute;top:-13px;left:26px;margin:0;background:var(--verde);color:var(--noite);font-weight:800;font-size:.7rem;text-transform:uppercase;padding:2px 10px}
-.preco{margin:0}
-.preco strong{font-size:2.8rem;color:var(--verde);margin:0 6px}
-.planos ul{list-style:none;flex:1}
-.planos li{padding:8px 0;border-bottom:1px solid var(--borda)}
-.planos li::before{content:"✓ ";color:var(--verde)}
 details{border-top:1px solid #0b0f0d40;padding:18px 0}
 summary{cursor:pointer;font-weight:600;display:flex;justify-content:space-between;gap:16px;list-style:none}
 summary::after{content:"+";font-weight:800}
@@ -76,7 +66,7 @@ footer{text-align:center;padding:48px 6vw;border-top:1px solid var(--borda)}
 @media(max-width:860px){
   nav{display:none}
   .w{padding:56px 6vw}
-  .hero .w,.duas,.pilares,.planos,.passos>li{grid-template-columns:1fr}
+  .hero .w,.duas,.pilares,.passos>li{grid-template-columns:1fr}
   .passos>li{gap:20px}
   .passos>li:nth-child(even)>figure{order:0}
   .grade{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}
@@ -97,8 +87,6 @@ footer{text-align:center;padding:48px 6vw;border-top:1px solid var(--borda)}
 @keyframes correr{to{transform:translateX(-50%)}}
 @media(max-width:860px){.trilho{animation-duration:34s}}
 @media(prefers-reduced-motion:reduce){.trilho{animation:none}}
-.chamada{text-align:center;margin-top:44px}
-.chamada a{display:inline-block}
-.chamada p{margin:12px 0 0}
-.contato{font-weight:600;color:#25d366}
-.chamada img{display:block}
+.redes{display:flex;justify-content:center;flex-wrap:wrap;gap:48px}
+.redes img{display:block;margin:0 auto}
+.redes p{margin:12px 0 0;font-weight:600}
