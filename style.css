@@ -98,4 +98,7 @@ footer{text-align:center;padding:48px 6vw;border-top:1px solid var(--borda)}
 @media(max-width:860px){.trilho{animation-duration:34s}}
 @media(prefers-reduced-motion:reduce){.trilho{animation:none}}
 .chamada{text-align:center;margin-top:44px}
-.chamada p{font-weight:600;font-size:1.15rem}
+.chamada a{display:inline-block}
+.chamada p{margin:12px 0 0}
+.contato{font-weight:600;color:#25d366}
+.chamada img{display:block}
