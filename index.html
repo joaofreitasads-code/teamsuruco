@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Team Suruco | Consultoria de treino online</title>
-<meta name="description" content="Consultoria individual do personal Suruco. Planos mensal, trimestral e anual.">
+<meta name="description" content="Consultoria individual do personal Suruco. Plano mensal por R$ 147.">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topo"><a class="marca" href="#inicio">T<i>S</i></a>
-<nav><a href="#metodo">Método</a><a href="#resultados">Resultados</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a></nav>
+<nav><a href="#metodo">Método</a><a href="#resultados">Resultados</a><a href="#planos">Plano</a><a href="#duvidas">Dúvidas</a></nav>
 <a class="btn pequeno" href="#pre">Fazer parte do time <b>+</b></a></header>
 <main>
 
@@ -62,27 +62,14 @@
 </div></section>
 
 <section id="planos" class="escuro"><div class="w">
-  <h2>Escolha seu plano</h2>
-  <p class="centro">Quanto maior o compromisso, mais tempo para construir resultado.</p>
+  <h2>Consultoria mensal</h2>
+  <p class="centro">Um plano único, com acompanhamento individual.</p>
   <div class="planos">
     <article>
       <h3>Mensal</h3>
-      <p class="preco">R$ <strong>--</strong><small>/mês</small></p>
+      <p class="preco">R$ <strong>147</strong><small>/mês</small></p>
       <ul><li>Treino personalizado</li><li>Suporte para dúvidas</li><li>Ajuste do treino no ciclo</li></ul>
-      <a class="btn vazado" href="https://ig.me/m/_suruco" target="_blank" rel="noopener">Quero o mensal</a>
-    </article>
-    <article class="destaque">
-      <p class="etiqueta">Recomendado</p>
-      <h3>Trimestral</h3>
-      <p class="preco">R$ <strong>--</strong><small>/trimestre</small></p>
-      <ul><li>Tudo do mensal</li><li>Planejamento em fases por 3 meses</li><li>Reavaliações periódicas</li></ul>
-      <a class="btn" href="https://ig.me/m/_suruco" target="_blank" rel="noopener">Quero o trimestral</a>
-    </article>
-    <article>
-      <h3>Anual</h3>
-      <p class="preco">R$ <strong>--</strong><small>/ano</small></p>
-      <ul><li>Tudo do trimestral</li><li>Periodização para o ano inteiro</li><li>Acompanhamento de longo prazo</li></ul>
-      <a class="btn vazado" href="https://ig.me/m/_suruco" target="_blank" rel="noopener">Quero o anual</a>
+      <a class="btn" href="https://ig.me/m/_suruco" target="_blank" rel="noopener">Quero entrar</a>
     </article>
   </div>
 </div></section>
@@ -103,7 +90,7 @@
 <form id="form">
 <label>Nome<input name="Nome" required></label>
 <label>Objetivo<select name="Objetivo"><option>Ganhar massa</option><option>Reduzir gordura</option><option>Performance no esporte</option><option>Saúde e rotina</option></select></label>
-<label>Plano<select name="Plano"><option>Mensal</option><option>Trimestral</option><option>Anual</option></select></label>
+<input type="hidden" name="Plano" value="Mensal (R$ 147)">
 <label>Rotina, histórico e lesões<textarea name="Rotina" rows="4"></textarea></label>
 <button class="btn escura">Enviar pré-seleção <b>+</b></button>
 <p id="aviso" role="status"></p>

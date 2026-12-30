@@ -23,11 +23,7 @@ document.getElementById('form').addEventListener('submit', async e => {
   aviso.append(a);
 });
 
-// Botões dos planos levam ao formulário já com o plano escolhido.
-document.querySelectorAll('#planos article').forEach(card => {
-  const btn = card.querySelector('a.btn');
-  btn.href = '#pre'; btn.removeAttribute('target');
-  btn.addEventListener('click', () => {
-    document.querySelector('[name=Plano]').value = card.querySelector('h3').textContent;
-  });
-});
+// O botão do plano leva ao formulário.
+const btn = document.querySelector('#planos article a.btn');
+btn.href = '#pre';
+btn.removeAttribute('target');
